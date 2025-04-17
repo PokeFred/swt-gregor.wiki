@@ -8,6 +8,17 @@ $ docker compose down
 ```
 
 ```shell
+# g
+$ cd frontend
+$ npm install
+
+$ npm run dev
+
+$ npm run build
+$ npm start
+```
+
+```shell
 $ .\backend\gradlew.bat init
 $ .\backend\gradlew.bat run
 $ .\backend\gradlew.bat build
