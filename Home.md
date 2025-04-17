@@ -7,6 +7,12 @@ $ docker compose up -d --build
 $ docker compose down
 ```
 
+```shell
+$ .\backend\gradlew.bat init
+$ .\backend\gradlew.bat run
+$ .\backend\gradlew.bat build
+```
+
 # Praktikumsaufgaben
 
 ## Praktikum 01
