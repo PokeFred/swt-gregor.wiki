@@ -6,9 +6,9 @@
 
 ## Praktikum 02
 1. Verteilungsdiagramm :x:
-2. GitHub einrichten :x:
+2. GitHub einrichten :heavy_check_mark:
 
 ## Praktikum 03
-1. Projektstruktur in Maven anlegen :x:
-2. Test des Build-Prozesses :x:
+1. Projektstruktur in Maven anlegen :heavy_check_mark:
+2. Test des Build-Prozesses :heavy_check_mark:
 3. Planen Sie Ihren ersten Sprint (Sprint-Planning) :x:
