@@ -23,12 +23,16 @@ $ npm start
 
 ## Backend
 ```shell
+# base setup
 $ cd Backend
 $ .\gradlew.bat init
 
+# Development-Mode
 $ .\gradlew.bat run
 
+# Production-Mode
 $ .\gradlew.bat build
+$ java -jar backend-0.0.0.jar
 ```
 
 # Praktikumsaufgaben
