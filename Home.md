@@ -7,6 +7,21 @@ $ docker compose up -d --build
 $ docker compose down
 ```
 
+## Ports
+```
+Frontend
+https://127.0.0.1:3000
+
+Backend
+http://127.0.0.1:3001
+
+Backend-External
+http://127.0.0.1:3002
+
+Database
+http://127.0.0.1:3306
+```
+
 ## Frontend
 ```shell
 # base setup
