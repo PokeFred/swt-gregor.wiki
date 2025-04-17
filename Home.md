@@ -21,10 +21,14 @@ $ npm run build
 $ npm start
 ```
 
+## Backend
 ```shell
-$ .\backend\gradlew.bat init
-$ .\backend\gradlew.bat run
-$ .\backend\gradlew.bat build
+$ cd Backend
+$ .\gradlew.bat init
+
+$ .\gradlew.bat run
+
+$ .\gradlew.bat build
 ```
 
 # Praktikumsaufgaben
