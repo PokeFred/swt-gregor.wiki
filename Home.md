@@ -7,13 +7,16 @@ $ docker compose up -d --build
 $ docker compose down
 ```
 
+## Frontend
 ```shell
-# g
+# base setup
 $ cd frontend
 $ npm install
 
+# Development-Mode
 $ npm run dev
 
+# Production-Mode
 $ npm run build
 $ npm start
 ```
