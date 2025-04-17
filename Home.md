@@ -1,3 +1,12 @@
+# Guides
+```shell
+$ git clone https://github.com/PokeFred/swt-gregor.git
+$ cd swt-gregor
+$ docker compose up -d --build
+
+$ docker compose down
+```
+
 # Praktikumsaufgaben
 
 ## Praktikum 01
