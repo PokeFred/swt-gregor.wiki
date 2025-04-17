@@ -50,6 +50,9 @@ $ .\gradlew.bat build
 $ java -jar backend-0.0.0.jar
 ```
 
+## Backend-External
+Same as the normal backend (use `backend-external`-Folder)
+
 # Praktikumsaufgaben
 
 ## Praktikum 01
