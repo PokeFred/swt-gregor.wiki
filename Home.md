@@ -68,5 +68,8 @@ Same as the normal backend (use `backend-external`-Folder)
 2. Test des Build-Prozesses :white_check_mark:
 3. Planen Sie Ihren ersten Sprint (Sprint-Planning) :x:
 
-## Tutorials
+# Tutorials
 https://malshani-wijekoon.medium.com/spring-boot-folder-structure-best-practices-18ef78a81819
+
+# Docs
+https://eclipse.dev/paho/files/javadoc/org/eclipse/paho/client/mqttv3/package-summary.html
