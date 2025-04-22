@@ -67,3 +67,6 @@ Same as the normal backend (use `backend-external`-Folder)
 1. Projektstruktur in Maven anlegen :white_check_mark:
 2. Test des Build-Prozesses :white_check_mark:
 3. Planen Sie Ihren ersten Sprint (Sprint-Planning) :x:
+
+## Tutorials
+https://malshani-wijekoon.medium.com/spring-boot-folder-structure-best-practices-18ef78a81819
