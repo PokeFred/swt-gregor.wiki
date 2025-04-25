@@ -69,13 +69,10 @@ Same as the normal backend (use `backend-external`-Folder)
 3. Planen Sie Ihren ersten Sprint (Sprint-Planning) :x:
 
 # Tutorials
-https://malshani-wijekoon.medium.com/spring-boot-folder-structure-best-practices-18ef78a81819
+- https://malshani-wijekoon.medium.com/spring-boot-folder-structure-best-practices-18ef78a81819
 
 # Docs
-https://eclipse.dev/paho/files/javadoc/org/eclipse/paho/client/mqttv3/package-summary.html
-
-https://docs.spring.io/spring-framework/reference/core.html
-
-https://docs.spring.io/spring-boot/reference/using/index.html
-
-https://docs.spring.io/spring-framework/docs/6.2.x/javadoc-api/org/springframework/context/annotation/Configuration.html
+- https://eclipse.dev/paho/files/javadoc/org/eclipse/paho/client/mqttv3/package-summary.html
+- https://docs.spring.io/spring-framework/reference/core.html
+- https://docs.spring.io/spring-boot/reference/using/index.html
+- https://docs.spring.io/spring-framework/docs/6.2.x/javadoc-api/org/springframework/context/annotation/Configuration.html
