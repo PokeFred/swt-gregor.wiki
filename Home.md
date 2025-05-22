@@ -76,3 +76,4 @@ Same as the normal backend (use `backend-external`-Folder)
 - https://docs.spring.io/spring-framework/reference/core.html
 - https://docs.spring.io/spring-boot/reference/using/index.html
 - https://docs.spring.io/spring-framework/docs/6.2.x/javadoc-api/org/springframework/context/annotation/Configuration.html
+- https://spring.io/guides/gs/accessing-data-mysql
