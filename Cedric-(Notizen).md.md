@@ -14,5 +14,6 @@ $ ./gradlew run
 
 ## Session
 - `<backend>/src/main/java/de/gregor/swt/service/SessionService.java`
+- `<backend>/src/main/java/de/gregor/swt/repository/SessionRepository.java`
 - `<backend>/src/main/java/de/gregor/swt/model/SessionModel.java`
 - `<backend>/src/main/java/de/gregor/swt/dto/SessionDTO.java`
