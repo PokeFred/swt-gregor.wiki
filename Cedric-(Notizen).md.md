@@ -9,6 +9,7 @@ $ ./gradlew run
 
 ## Base Controller
 - `<backend>/src/main/java/de/gregor/swt/controller/UserController.java`
+- Session Stuff is in UserController too
 
 ## User
 - `<backend>/src/main/java/de/gregor/swt/service/UserService.java`
