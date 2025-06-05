@@ -6,3 +6,8 @@ $ cd Backend
 $ chmod +x ./gradlew
 $ ./gradlew run
 ```
+
+`<backend>/src/main/java/de/gregor/swt/controller/UserController.java`
+`<backend>/src/main/java/de/gregor/swt/controller/User.java`
+`<backend>/src/main/java/de/gregor/swt/controller/UserRepository.java`
+`<backend>/src/main/java/de/gregor/swt/controller/UserRepository.java`
