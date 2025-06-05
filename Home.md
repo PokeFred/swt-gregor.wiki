@@ -71,6 +71,7 @@ Same as the normal backend (use `backend-external`-Folder)
 # Tutorials
 - https://malshani-wijekoon.medium.com/spring-boot-folder-structure-best-practices-18ef78a81819
 - https://spring.io/guides/gs/accessing-data-mysql
+- https://www.baeldung.com/lombok-builder-inheritance
 
 # Docs
 - https://eclipse.dev/paho/files/javadoc/org/eclipse/paho/client/mqttv3/package-summary.html
