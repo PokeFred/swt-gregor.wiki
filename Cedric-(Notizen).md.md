@@ -12,7 +12,7 @@ $ ./gradlew run
 - `<backend>/src/main/java/de/gregor/swt/controller/UserRepository.java`
 - `<backend>/src/main/java/de/gregor/swt/controller/UserRepository.java`
 
-### Session
+## Session
 - `<backend>/src/main/java/de/gregor/swt/service/SessionService.java`
 - `<backend>/src/main/java/de/gregor/swt/model/SessionModel.java`
 - `<backend>/src/main/java/de/gregor/swt/dto/SessionDTO.java`
