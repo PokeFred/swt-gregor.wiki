@@ -8,9 +8,12 @@ $ ./gradlew run
 ```
 
 - `<backend>/src/main/java/de/gregor/swt/controller/UserController.java`
-- `<backend>/src/main/java/de/gregor/swt/controller/User.java`
-- `<backend>/src/main/java/de/gregor/swt/controller/UserRepository.java`
-- `<backend>/src/main/java/de/gregor/swt/controller/UserRepository.java`
+
+## User
+- `<backend>/src/main/java/de/gregor/swt/service/UserService.java`
+- `<backend>/src/main/java/de/gregor/swt/repository/UserRepository.java`
+- `<backend>/src/main/java/de/gregor/swt/model/UserModel.java`
+- `<backend>/src/main/java/de/gregor/swt/dto/UserDTO.java`
 
 ## Session
 - `<backend>/src/main/java/de/gregor/swt/service/SessionService.java`
