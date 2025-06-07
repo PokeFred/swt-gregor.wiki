@@ -1,12 +1,11 @@
 ```bash
 $ git clone https://github.com/PokeFred/swt-gregor.git
 $ cd swt-gregor
+$ docker compose down && docker compose up -d --build
 
 $ cd Backend
 $ chmod +x ./gradlew
 $ ./gradlew run
-
-$ docker compose down && docker compose up -d --build
 ```
 
 ## Base Controller
