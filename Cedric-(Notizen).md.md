@@ -56,6 +56,23 @@ public class UserController {
             return new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
         }
     }
+
+    public static class UpdateData {
+        private String identifier;
+
+        @JsonCreator
+        public UpdateData(@JsonProperty("identifier") String identifier) {
+            this.identifier = identifier;
+        }
+    }
+
+        @PostMapping
+    public ResponseEntity<Void> update(@RequestBody UpdateData data) {
+        } catch (Exception exception) {
+            System.out.println(exception.getMessage());
+            return new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
+        }
+    }
 }
 ```
 ```java
