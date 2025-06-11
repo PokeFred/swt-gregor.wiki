@@ -153,4 +153,4 @@ public class UserDTO {
 |----------------|-------------------------------|
 | @RequestBody   | `public static class UpdateData {}`<br />`public ResponseEntity<Void> test(@RequestBody TestData data) {}` |
 | @RequestParam  | Route: `/all?limit=5`<br /><br />`@GetMapping("/all")`<br />`public ResponseEntity<Void> test(@RequestParam(required = false, defaultValue = "10") int limit) {}` |
-| @PathVariable  | `@GetMapping("/users/{id}")`<br />`public ResponseEntity<UserDTO> get(@PathVariable String id) {}` |
+| @PathVariable  | `@GetMapping("/test/{id}")`<br />`public ResponseEntity<TestDTO> get(@PathVariable String id) {}` |
