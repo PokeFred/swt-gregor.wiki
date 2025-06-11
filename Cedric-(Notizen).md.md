@@ -30,6 +30,32 @@ $ docker logs swt_backend
 
 ## Modeling and Data Guide (Cheat Sheet)
 ```java
+@RequestMapping("/user")
+public class UserController {
+    private final UserService service;
+
+    @Autowired
+    public UserController(UserService service) {
+        this.service = service;
+    }
+
+    @GetMapping("/")
+    public ResponseEntity<List<UserDTO>> all() {
+        try {
+            List<UserDTO> users = this.service.getAll()
+                .stream()
+                .map(UserDTO::new)
+                .collect(Collectors.toList());
+
+            return new ResponseEntity<>(users, HttpStatus.OK);
+        } catch (Exception exception) {
+            System.out.println(exception.getMessage());
+            return new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
+        }
+    }
+}
+```
+```java
 @Service
 public class UserService {
     private final UserRepository repository;
