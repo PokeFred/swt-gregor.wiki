@@ -85,19 +85,34 @@ public interface UserRepository extends CrudRepository<UserModel, String> {}
 public class UserModel {
     @Id
     private String identifier;
-    // Private not final attributes
+    // ... private not final attributes
 
     // No Constructor
 
-    // Public getter & setter for the attributes
+    public String getIdentifier() {
+        return this.identifier;
+    }
+
+    public void setIdentifier(String identifier) {
+        this.identifier = identifier;
+    }
+
+    // ... public getter & setter for the attributes
 }
 ```
 ```java
 public class UserDTO {
-    // Private final attributes
+    private final String identifier;
+    // ... private final attributes
 
-    public UserDTO(UserModel model) {}
+    public UserDTO(UserModel model) {
+        this.identifier = model.getIdentifier();
+        // ... attributes
+    }
 
-    // Public getter for the attributes
+    public String getIdentifier() {
+        return this.identifier;
+    }
+    // ... public getter for the attributes
 }
 ```
