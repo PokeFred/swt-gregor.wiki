@@ -68,6 +68,9 @@ public class UserController {
 
         @PostMapping
     public ResponseEntity<Void> update(@RequestBody UpdateData data) {
+        try {
+            System.out.println(data.identifier);
+            return new ResponseEntity<>(HttpStatus.OK);
         } catch (Exception exception) {
             System.out.println(exception.getMessage());
             return new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
