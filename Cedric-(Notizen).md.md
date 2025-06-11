@@ -29,20 +29,20 @@ $ docker logs swt_backend
 - `<backend>/src/main/java/de/gregor/swt/dto/SessionDTO.java`
 
 ## Modeling and Data Guide (Cheat Sheet)
-```
+```java
 @Service
 public class UserService {
-    private final UserRepository userRepository;
+    private final UserRepository repository;
 
     @Autowired
-    public UserService(UserRepository userRepository) {
-        this.userRepository = userRepository;
+    public UserService(UserRepository repository) {
+        this.repository = repository;
     }
 
     @Transactional
     public ArrayList<UserModel> getAll() {
         ArrayList<UserModel> arr = new ArrayList<>();
-        userRepository.findAll().forEach(arr::add);
+        repository.findAll().forEach(arr::add);
 
         return arr;
     }
