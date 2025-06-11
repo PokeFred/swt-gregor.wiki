@@ -78,6 +78,7 @@ public class UserController {
     }
 }
 ```
+
 ```java
 @Service
 public class UserService {
@@ -97,9 +98,11 @@ public class UserService {
     }
 }
 ```
+
 ```java
 public interface UserRepository extends CrudRepository<UserModel, String> {}
 ```
+
 ```java
 @Entity
 public class UserModel {
@@ -120,6 +123,7 @@ public class UserModel {
     // ... public getter & setter for the attributes
 }
 ```
+
 ```java
 public class UserDTO {
     private final String identifier;
@@ -136,3 +140,18 @@ public class UserDTO {
     // ... public getter for the attributes
 }
 ```
+
+| Annotation     | Sinn/Zweck                    |
+|----------------|-------------------------------|
+| @GetMapping    | Abrufen einer Ressource       |
+| @PostMapping   | Erstellen einer Ressource     |
+| @PutMapping    | Aktualisieren einer Ressource |
+| @DeleteMapping | Löschen einer Ressource       |
+
+
+| Annotation     | Sinn/Zweck                    |
+|----------------|-------------------------------|
+| @RequestBody   | |
+| @RequestParam  | |
+| @PathVariable  | |
+| @RequestHeader | |
