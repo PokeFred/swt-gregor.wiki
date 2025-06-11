@@ -28,9 +28,7 @@ $ docker logs swt_backend
 - `<backend>/src/main/java/de/gregor/swt/model/SessionModel.java`
 - `<backend>/src/main/java/de/gregor/swt/dto/SessionDTO.java`
 
-## Modeling and Data Guide
-- DTO (from Constructor with Model as Parameter)
-
+## Modeling and Data Guide (Cheat Sheet)
 ```java
 @Entity
 public class UserModel {
