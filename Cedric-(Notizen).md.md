@@ -27,3 +27,28 @@ $ docker logs swt_backend
 - `<backend>/src/main/java/de/gregor/swt/repository/SessionRepository.java`
 - `<backend>/src/main/java/de/gregor/swt/model/SessionModel.java`
 - `<backend>/src/main/java/de/gregor/swt/dto/SessionDTO.java`
+
+## Modeling and Data Guide
+- DTO (from Constructor with Model as Parameter)
+
+```java
+@Entity
+public class UserModel {
+    @Id
+    private String identifier;
+    // Private not final attributes
+
+    // No Constructor
+
+    // Public getter & setter for the attributes
+}
+```
+```java
+public class UserDTO {
+    // Private final attributes
+
+    public UserDTO(UserModel model) {}
+
+    // Public getter for the attributes
+}
+```
