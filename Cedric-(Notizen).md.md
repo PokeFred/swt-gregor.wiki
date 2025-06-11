@@ -66,7 +66,7 @@ public class UserController {
         }
     }
 
-        @PostMapping
+    @PostMapping
     public ResponseEntity<Void> update(@RequestBody UpdateData data) {
         try {
             System.out.println(data.identifier);
