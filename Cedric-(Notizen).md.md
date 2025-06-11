@@ -9,6 +9,10 @@ $ ./gradlew run
 
 $ cd frontend
 $ npm install # pnpm install
+# Dev
+$ npm run dev # pnpm dev
+# Prod
+$ npm run build && npm run start # pnpm build && pnpm start
 
 $ docker compose down && docker compose up -d --build
 $ docker logs swt_frontend
