@@ -29,6 +29,9 @@ $ docker logs swt_backend
 - `<backend>/src/main/java/de/gregor/swt/dto/SessionDTO.java`
 
 ## Modeling and Data Guide (Cheat Sheet)
+Notes:
+- User is just needed internal, not as request (no DTO to Model)
+
 ```java
 @RequestMapping("/user")
 public class UserController {
