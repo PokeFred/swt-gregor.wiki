@@ -53,7 +53,7 @@ public class UserController {
             return new ResponseEntity<>(users, HttpStatus.OK);
         } catch (Exception exception) {
             System.out.println(exception.getMessage());
-            return new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
+            return new ResponseEntity<>("Error: internal server error.", HttpStatus.INTERNAL_SERVER_ERROR);
         }
     }
 
@@ -73,7 +73,7 @@ public class UserController {
             return new ResponseEntity<>(HttpStatus.OK);
         } catch (Exception exception) {
             System.out.println(exception.getMessage());
-            return new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
+            return new ResponseEntity<>("Error: internal server error.", HttpStatus.INTERNAL_SERVER_ERROR);
         }
     }
 }
