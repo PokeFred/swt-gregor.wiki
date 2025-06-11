@@ -69,8 +69,8 @@ public class UserService {
     }
 
     @Transactional
-    public ArrayList<UserModel> getAll() {
-        ArrayList<UserModel> arr = new ArrayList<>();
+    public List<UserModel> getAll() {
+        List<UserModel> arr = new ArrayList<>();
         repository.findAll().forEach(arr::add);
 
         return arr;
