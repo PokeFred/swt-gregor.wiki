@@ -151,7 +151,6 @@ public class UserDTO {
 
 | Annotation     | Sinn/Zweck                    |
 |----------------|-------------------------------|
-| @RequestBody   | `public static class UpdateData { /* ... */ }`<br />`public ResponseEntity<Void> test(@RequestBody TestData data) {}` |
+| @RequestBody   | `public static class UpdateData {}`<br />`public ResponseEntity<Void> test(@RequestBody TestData data) {}` |
 | @RequestParam  | Route: `/all?limit=5`<br /><br />`@GetMapping("/all")`<br />`public ResponseEntity<Void> test(@RequestParam(required = false, defaultValue = "10") int limit) {}` |
-| @PathVariable  | |
-| @RequestHeader | |
+| @PathVariable  | `@GetMapping("/users/{id}")`<br />`public ResponseEntity<UserDTO> get(@PathVariable String id) {}` |
