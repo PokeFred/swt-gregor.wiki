@@ -152,6 +152,6 @@ public class UserDTO {
 | Annotation     | Sinn/Zweck                    |
 |----------------|-------------------------------|
 | @RequestBody   | `public ResponseEntity<Void> test(@RequestBody TestData data) {}` |
-| @RequestParam  | `public ResponseEntity<Void> test(@RequestParam(required = false, defaultValue = "10") int limit) {}`\nBsp.: `/all?limit=5` |
+| @RequestParam  | `public ResponseEntity<Void> test(@RequestParam(required = false, defaultValue = "10") int limit) {}`<br />Bsp.: `/all?limit=5` |
 | @PathVariable  | |
 | @RequestHeader | |
