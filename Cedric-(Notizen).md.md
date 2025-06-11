@@ -87,7 +87,7 @@ public class UserModel {
     private String identifier;
     // ... private not final attributes
 
-    // No Constructor
+    public UserModel() {} // Empty Constructor (No Parameter)
 
     public String getIdentifier() {
         return this.identifier;
