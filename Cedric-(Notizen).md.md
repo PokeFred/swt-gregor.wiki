@@ -145,15 +145,15 @@ public class UserDTO {
 
 ## Frontend (Roadmap)
 - routes
-	- (app)
-		- app
-			- courses
-			- profile
-				- [ ] +page.svelte **[GET => /app/profile; Profile Page]**
-				- [ ] +page.server.ts
-			- [ ] +page.svelte **[GET => /app; Home Page with Fast Links]**
-		- [x] +layout.svelte
-		- [x] +layout.server.ts
+    - (app)
+        - app
+            - courses
+            - profile
+                - [ ] +page.svelte **[GET => /app/profile; Profile Page]**
+                - [ ] +page.server.ts
+            - [ ] +page.svelte **[GET => /app; Home Page with Fast Links]**
+        - [x] +layout.svelte
+        - [x] +layout.server.ts
 	- (auth)
 		- login
 			- [x] +page.svelte **[GET => /login; Login Page]**
