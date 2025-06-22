@@ -142,3 +142,28 @@ public class UserDTO {
 | @RequestBody   | `public static class UpdateData {}`<br />`public ResponseEntity<Void> test(@RequestBody TestData data) {}` |
 | @RequestParam  | Route: `/all?limit=5`<br /><br />`@GetMapping("/all")`<br />`public ResponseEntity<Void> test(@RequestParam(required = false, defaultValue = "10") int limit) {}` |
 | @PathVariable  | `@GetMapping("/test/{id}")`<br />`public ResponseEntity<TestDTO> get(@PathVariable String id) {}` |
+
+## Frontend (Roadmap)
+- routes
+	- (app)
+		- app
+			- courses
+			- profile
+				- [ ] +page.svelte **[GET => /app/profile; Profile Page]**
+				- [ ] +page.server.ts
+			- [ ] +page.svelte **[GET => /app; Home Page with Fast Links]**
+		- [x] +layout.svelte
+		- [x] +layout.server.ts
+	- (auth)
+		- login
+			- [x] +page.svelte **[GET => /login; Login Page]**
+			- [x] +page.server.ts
+		- logout
+			- [x] +server.ts **[GET => /logout; Logout-Redirect Page]**
+		- register
+			- [x] +page.svelte **[GET => /register; Sign up Page]**
+			- [x] +page.server.ts
+	- (public)
+		- [x] +page.svelte **[GET => /; Welcome Page]**
+	- [ ] +layout.svelte
+	- [ ] +layout.server.ts
