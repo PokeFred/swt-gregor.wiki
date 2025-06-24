@@ -171,7 +171,7 @@ public class UserDTO {
 ## Backend (Roadmap)
 - controller
     - [ ] AuthController
-    - [ ] UserController
+    - [x] UserController
     - [ ] SessionController
 - service
     - [x] UserService
