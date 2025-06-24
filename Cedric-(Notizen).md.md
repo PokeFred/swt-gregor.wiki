@@ -167,3 +167,21 @@ public class UserDTO {
         - [ ] +page.svelte **[GET => /; Welcome Page]**
     - [ ] +layout.svelte
     - [ ] +layout.server.ts
+
+## Backend (Roadmap)
+- controller
+    - [ ] AuthController
+    - [ ] UserController
+    - [ ] SessionController
+- service
+    - [ ] UserService
+    - [ ] SessionService
+- repository
+    - [ ] UserRepository
+    - [ ] SessionRepository
+- model
+    - [ ] UserModel
+    - [ ] SessionModel
+- dto
+    - [ ] UserDTO
+    - [ ] SessionDTO
