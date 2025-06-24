@@ -174,14 +174,14 @@ public class UserDTO {
     - [ ] UserController
     - [ ] SessionController
 - service
-    - [ ] UserService
-    - [ ] SessionService
+    - [x] UserService
+    - [x] SessionService
 - repository
-    - [ ] UserRepository
-    - [ ] SessionRepository
+    - [x] UserRepository
+    - [x] SessionRepository
 - model
-    - [ ] UserModel
-    - [ ] SessionModel
+    - [x] UserModel
+    - [x] SessionModel
 - dto
-    - [ ] UserDTO
-    - [ ] SessionDTO
+    - [x] UserDTO
+    - [x] SessionDTO
