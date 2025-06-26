@@ -68,7 +68,7 @@
         - Beispiel: Klassen im dto Ordner
         - Fragen ob pattern in ordnung
         - https://www.baeldung.com/java-dto-pattern
-    - [ ] State (Verhaltensmuster/Behavioral Pattern)
+    - [ ] State oder Iterator (Verhaltensmuster/Behavioral Pattern)
         - hinschreiben wo es im code ist
 
 - [ ] Entwurfsmuster im Klassendiagramm markiert
