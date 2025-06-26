@@ -149,11 +149,11 @@ public class UserDTO {
         - app
             - courses
             - profile
-                - [ ] +page.svelte **[GET => /app/profile; Profile Page]**
+                - [x] +page.svelte **[GET => /app/profile; Profile Page]**
                 - [ ] +page.server.ts
             - [ ] +page.svelte **[GET => /app; Home Page with Fast Links]**
-        - [ ] +layout.svelte
-        - [ ] +layout.server.ts
+        - [x] +layout.svelte
+        - [x] +layout.server.ts
     - (auth)
         - login
             - [ ] +page.svelte **[GET => /login; Login Page]**
