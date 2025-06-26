@@ -56,7 +56,7 @@
 - [ ] Für Backend erstellt
     - [ ] Überprüft, ob konsistent mit Implmementierung
         
-- [ ] Für Backend-External erstellt (?)
+- [ ] Für Backend-External erstellt
     - [ ] Überprüft, ob konsistent mit Implmementierung
 
 
@@ -64,16 +64,16 @@
 - [ ] Entwurfsmuster implementiert
     - [x] Factory-Method (Erzeugungssmuster/Creational Pattern)
         - Beispiel: get Methode in der Klasse UserService
-    - [x] DTO (Strukturmuster/Structural Pattern)
-        - Beispiel: Klassen im dto Ordner
-        - Fragen ob pattern in ordnung
-        - https://www.baeldung.com/java-dto-pattern
+    - [x] Proxy (Strukturmuster/Structural Pattern)
+        - Beispiel: MqttService (Backend-External), Wrapped MqttAsyncClient, um einen konfigurierten Mqtt client bereitzustellen
     - [ ] Iterator Pattern (Verhaltensmuster/Behavioral Pattern)
         - hinschreiben wo es im code ist
 
 - [ ] Entwurfsmuster im Klassendiagramm markiert
     - Farblich oder mit Notation
 - [ ] Begründung, warum man die Patterns nutzt
+
+- Nur Patterns nutzen, die in der VL aufgelistet wurden
 
 ---
 
