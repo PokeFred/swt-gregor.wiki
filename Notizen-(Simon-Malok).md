@@ -147,7 +147,7 @@ Attributen und Methoden gemäß den UML-Konventionen.
 - utils? (wahrscheinlich entfernen)
     - ...
 
-### Implementation:
+### Implementierung:
 - Beispielcode zur implementation von Klassen im Cheat Sheet von Cedrik
     - DTO
     - Model
