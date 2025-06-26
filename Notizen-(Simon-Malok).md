@@ -80,7 +80,21 @@
 ## Implementierung
 - [ ] Locations von Backend-External nach Backend (via MQTT) persistent speichern
 - [ ] State Klassen persistent speichern (LocationModel)
-- [ ] ... (Issues gucken, was fehlt)
+- [ ] CourseModel hilfsangebote variable
+- [ ] GET und PATCH route für personality (update geht nicht)
+- [ ] Apartment Controller
+- [ ] Fürs profile GET und PATCH route (Fürs updaten)
+- [ ] Eine Seite mit Kursangeboten
+    - [ ] Eine Seite zum Erstellen
+    - [ ] GET, PATCH, POST, DELETE methoden
+    - [ ] filter methode (GET)
+- [ ] Eine Seite mit Wohnungen
+    - [ ] Eine Seite zum Erstellen
+    - [ ] GET, PATCH, POST, DELETE methoden
+    - [ ] filter methode (GET)
+- [ ] Eine Seite mit Locations
+    - [ ] GET, ALL methoden
+- [ ] Login (Wilkokmmen) Seite verfeinern (Wohnungen, Angebote etc. sehen)
 
 ---
 
