@@ -149,24 +149,24 @@ public class UserDTO {
         - app
             - courses
             - profile
-                - [x] +page.svelte **[GET => /app/profile; Profile Page]**
                 - [ ] +page.server.ts
+                - [x] +page.svelte **[GET => /app/profile; Profile Page]**
             - [ ] +page.svelte **[GET => /app; Home Page with Fast Links]**
-        - [x] +layout.svelte
         - [x] +layout.server.ts
+        - [x] +layout.svelte
     - (auth)
         - login
-            - [ ] +page.svelte **[GET => /login; Login Page]**
-            - [ ] +page.server.ts
+            - [x] +page.server.ts
+            - [X] +page.svelte **[GET => /login; Login Page]**
         - logout
-            - [ ] +server.ts **[GET => /logout; Logout-Redirect Page]**
+            - [x] +server.ts **[GET => /logout; Logout-Redirect Page]**
         - register
-            - [ ] +page.svelte **[GET => /register; Sign up Page]**
-            - [ ] +page.server.ts
+            - [x] +page.server.ts
+            - [X] +page.svelte **[GET => /register; Sign up Page]**
     - (public)
-        - [ ] +page.svelte **[GET => /; Welcome Page]**
-    - [ ] +layout.svelte
-    - [ ] +layout.server.ts
+        - [x] +page.svelte **[GET => /; Welcome Page]**
+    - [X] +layout.server.ts
+    - [X] +layout.svelte
 
 ## Backend (Roadmap)
 - controller
