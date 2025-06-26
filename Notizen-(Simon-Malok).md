@@ -68,7 +68,7 @@
         - Beispiel: Klassen im dto Ordner
         - Fragen ob pattern in ordnung
         - https://www.baeldung.com/java-dto-pattern
-    - [ ] State oder Iterator (Verhaltensmuster/Behavioral Pattern)
+    - [ ] Iterator Pattern (Verhaltensmuster/Behavioral Pattern)
         - hinschreiben wo es im code ist
 
 - [ ] Entwurfsmuster im Klassendiagramm markiert
@@ -96,12 +96,13 @@
     - [ ] GET, ALL methoden
 - [ ] Login (Wilkokmmen) Seite verfeinern (Wohnungen, Angebote etc. sehen)
 
+- Tickets erstellen
+
 ---
 
 ## Sonstiges
 - [ ] Ungenutzte Klassen/Methoden löschen (z.B. Utils, NoPersonalityException)
-- [ ] State aus model ordner verschieben (vielleicht)
-    - Gucken ob es dort rein gehört (wird als submodal angezeigt)
+- [ ] StateModel löschen
 - [ ] Kontrolle, ob schichtprinzip durchgeführt
 - [ ] Fragen, ob daten von Frontend nach Backend direkt in model gemapped werden sollen (wegen DTO pattern, ansonsten DTOs nutzen)
 
