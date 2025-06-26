@@ -79,7 +79,6 @@
 
 ## Implementierung
 - [ ] Locations von Backend-External nach Backend (via MQTT) persistent speichern
-- [ ] State Klassen persistent speichern (LocationModel)
 - [ ] CourseModel hilfsangebote variable
 - [ ] GET und PATCH route für personality (update geht nicht)
 - [ ] Apartment Controller
@@ -101,8 +100,7 @@
 ---
 
 ## Sonstiges
-- [ ] Ungenutzte Klassen/Methoden löschen (z.B. Utils, NoPersonalityException)
-- [ ] StateModel löschen
+- [ ] Ungenutzte Klassen/Methoden löschen
 - [ ] Kontrolle, ob schichtprinzip durchgeführt
 - [ ] Fragen, ob daten von Frontend nach Backend direkt in model gemapped werden sollen (wegen DTO pattern, ansonsten DTOs nutzen)
 
@@ -148,8 +146,6 @@ Attributen und Methoden gemäß den UML-Konventionen.
 - dto
     - Data Transfer Objects
     - Für der Datentransfer von Backend zu Frontend mithilfe eines controllers
-- exception? (wahrscheinlich entfernen)
-    - ...
 - model
     - Fachklassen
     - Werden in der Datenbank persistent abgebildet
@@ -159,8 +155,6 @@ Attributen und Methoden gemäß den UML-Konventionen.
 - service
     - Fachlogik
     - Nutzt models, repositories, um Fachlogik zu implementieren
-- utils? (wahrscheinlich entfernen)
-    - ...
 
 ### Implementierung:
 - Beispielcode zur implementation von Klassen im Cheat Sheet von Cedric
