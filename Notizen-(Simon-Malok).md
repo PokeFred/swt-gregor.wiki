@@ -148,7 +148,7 @@ Attributen und Methoden gemäß den UML-Konventionen.
     - ...
 
 ### Implementierung:
-- Beispielcode zur implementation von Klassen im Cheat Sheet von Cedrik
+- Beispielcode zur implementation von Klassen im Cheat Sheet von Cedric
     - DTO
     - Model
     - Repository
