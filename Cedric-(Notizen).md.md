@@ -190,7 +190,8 @@ public class UserDTO {
 
 - Profile [GET, PATCH]
 - Personality [GET, PATCH]
-- Kursangebote [GET, POST, PATCH, DELETE]
-- Wohnungen [GET, POST, PATCH, DELETE]
+- Kursangebote [GET, POST, PATCH, DELETE] (filter)
+- Wohnungen [GET, POST, PATCH, DELETE] (filter)
+- Orte [GET] (all)
 - [ ] ?
 - Apartment Controller
