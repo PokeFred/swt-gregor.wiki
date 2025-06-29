@@ -206,3 +206,11 @@ public class UserDTO {
 - Orte [GET] (all)
 - [ ] ?
 - Apartment Controller
+
+- ApartmentController
+  - [ ] List<ApartmentDTO> all()
+  - [ ] List<ApartmentDTO> filter()
+  - [ ] ApartmentDTO get(String identifier)
+  - [ ] void post()
+  - [ ] void patch(String identifier)
+  - [ ] void delete identifier)
