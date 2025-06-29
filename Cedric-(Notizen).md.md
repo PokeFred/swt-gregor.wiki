@@ -18,7 +18,13 @@ $ docker logs swt_backend
 
 ## How to write a controller
 
-```java
+```
+5. all
+1. get
+2. post
+3. patch
+4. delete
+6. filter
 ```
 
 ## Modeling and Data Guide (Cheat Sheet)
