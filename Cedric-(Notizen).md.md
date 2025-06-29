@@ -249,3 +249,4 @@ public class UserDTO {
 
 - [Controller] all()/filter() -> needing pagination
 - [Controller] post()/patch() -> data checks on form body
+- [Controller] * -> roles to check authorization
