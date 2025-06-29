@@ -224,9 +224,9 @@ public class UserDTO {
   - [x] CourseDTO get(String identifier)
   - [x] void post()
   - [x] void patch(String identifier)
-  - [y] void delete identifier)
+  - [x] void delete identifier)
 
 ## Future Work
 
 - [Controller] all()/filter() -> needing pagination
-- [Controller] post()/patch() -> Data checks on form body
+- [Controller] post()/patch() -> data checks on form body
