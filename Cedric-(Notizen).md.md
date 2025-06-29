@@ -19,12 +19,12 @@ $ docker logs swt_backend
 ## How to write a controller
 
 ```
-5. all
-1. get
-2. post
-3. patch
-4. delete
-6. filter
+1. all
+2. filter
+3. get
+4. post
+5. patch
+6. delete
 ```
 
 ## Modeling and Data Guide (Cheat Sheet)
