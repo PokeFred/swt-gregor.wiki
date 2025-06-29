@@ -209,8 +209,11 @@ public class UserDTO {
 
 - ApartmentController
   - [ ] List<ApartmentDTO> all()
+    - Pagination in the Future ?
   - [ ] List<ApartmentDTO> filter()
-  - [ ] ApartmentDTO get(String identifier)
-  - [ ] void post()
-  - [ ] void patch(String identifier)
-  - [ ] void delete identifier)
+    - Pagination in the Future ?
+    - Filter Options ?
+  - [x] ApartmentDTO get(String identifier)
+  - [x] void post()
+  - [x] void patch(String identifier)
+  - [x] void delete identifier)
