@@ -208,7 +208,7 @@ public class UserDTO {
 - Apartment Controller
 
 - ApartmentController
-  - [ ] List<ApartmentDTO> all()
+  - [x] List<ApartmentDTO> all()
     - Pagination in the Future ?
   - [ ] List<ApartmentDTO> filter()
     - Pagination in the Future ?
