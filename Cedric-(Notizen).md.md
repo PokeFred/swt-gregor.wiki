@@ -217,5 +217,13 @@ public class UserDTO {
   - [x] void post()
   - [x] void patch(String identifier)
   - [x] void delete identifier)
+- CoursesController
+  - [x] List<CourseDTO> all()
+  - [ ] List<CourseDTO> filter()
+    - Filter Options ?
+  - [x] CourseDTO get(String identifier)
+  - [ ] void post()
+  - [ ] void patch(String identifier)
+  - [ ] void delete identifier)
 
 - Pagination in the Future ?
