@@ -197,15 +197,12 @@ public class UserDTO {
     - [x] UserDTO
     - [x] SessionDTO
 
-## ToDo
+## Notes for work
 
 - Profile [GET, PATCH]
 - Personality [GET, PATCH]
-- Orte [GET] (all)
-- [ ] ?
-- Apartment Controller
 
-## ABC
+## ToDo
 
 - UserController
   - [ ] List<UserDTO> all()
