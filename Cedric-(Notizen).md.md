@@ -201,14 +201,28 @@ public class UserDTO {
 
 - Profile [GET, PATCH]
 - Personality [GET, PATCH]
-- Kursangebote [GET, POST, PATCH, DELETE] (filter)
-- Wohnungen [GET, POST, PATCH, DELETE] (filter)
 - Orte [GET] (all)
 - [ ] ?
 - Apartment Controller
 
 ## ABC
 
+- UserController
+  - [ ] List<UserDTO> all()
+  - [ ] List<UserDTO> filter()
+    - Filter Options ?
+  - [ ] UserDTO get(String identifier)
+  - [ ] void post()
+  - [ ] void patch(String identifier)
+  - [ ] void delete identifier)
+- SessionController
+  - [ ] List<SessionDTO> all()
+  - [ ] List<SessionDTO> filter()
+    - Filter Options ?
+  - [ ] SessionDTO get(String identifier)
+  - [ ] void post()
+  - [ ] void patch(String identifier)
+  - [ ] void delete identifier)
 - ApartmentController
   - [x] List<ApartmentDTO> all()
   - [ ] List<ApartmentDTO> filter()
@@ -225,6 +239,14 @@ public class UserDTO {
   - [x] void post()
   - [x] void patch(String identifier)
   - [x] void delete identifier)
+- LocationController (not created yet)
+  - [ ] List<LocationDTO> all()
+  - [ ] List<LocationDTO> filter()
+    - Filter Options ?
+  - [ ] LocationDTO get(String identifier)
+  - [ ] void post()
+  - [ ] void patch(String identifier)
+  - [ ] void delete identifier)
 
 ## Future Work
 
