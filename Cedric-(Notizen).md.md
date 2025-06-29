@@ -188,4 +188,9 @@ public class UserDTO {
 
 ## ToDo
 
+- Profile [GET, PATCH]
+- Personality [GET, PATCH]
+- Kursangebote [GET, POST, PATCH, DELETE]
+- Wohnungen [GET, POST, PATCH, DELETE]
 - [ ] ?
+- Apartment Controller
