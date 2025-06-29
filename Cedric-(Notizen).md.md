@@ -211,7 +211,7 @@ public class UserDTO {
   - [ ] UserDTO get(String identifier)
   - [ ] void post()
   - [ ] void patch(String identifier)
-  - [ ] void delete identifier)
+  - [ ] void delete (String identifier)
 - SessionController
   - [ ] List<SessionDTO> all()
   - [ ] List<SessionDTO> filter()
@@ -219,7 +219,7 @@ public class UserDTO {
   - [ ] SessionDTO get(String identifier)
   - [ ] void post()
   - [ ] void patch(String identifier)
-  - [ ] void delete identifier)
+  - [ ] void delete (String identifier)
 - ApartmentController
   - [x] List<ApartmentDTO> all()
   - [ ] List<ApartmentDTO> filter()
@@ -227,7 +227,7 @@ public class UserDTO {
   - [x] ApartmentDTO get(String identifier)
   - [x] void post()
   - [x] void patch(String identifier)
-  - [x] void delete identifier)
+  - [x] void delete (String identifier)
 - CoursesController
   - [x] List<CourseDTO> all()
   - [ ] List<CourseDTO> filter()
@@ -235,7 +235,7 @@ public class UserDTO {
   - [x] CourseDTO get(String identifier)
   - [x] void post()
   - [x] void patch(String identifier)
-  - [x] void delete identifier)
+  - [x] void delete (String identifier)
 - LocationController (not created yet)
   - [ ] List<LocationDTO> all()
   - [ ] List<LocationDTO> filter()
@@ -243,7 +243,7 @@ public class UserDTO {
   - [ ] LocationDTO get(String identifier)
   - [ ] void post()
   - [ ] void patch(String identifier)
-  - [ ] void delete identifier)
+  - [ ] void delete (String identifier)
 
 ## Future Work
 
