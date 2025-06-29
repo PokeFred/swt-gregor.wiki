@@ -16,6 +16,11 @@ $ docker logs swt_frontend
 $ docker logs swt_backend
 ```
 
+## How to write a controller
+
+```java
+```
+
 ## Modeling and Data Guide (Cheat Sheet)
 Notes:
 - User is just needed internal, not as request (no DTO to Model)
