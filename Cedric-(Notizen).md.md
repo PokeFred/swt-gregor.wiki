@@ -226,4 +226,7 @@ public class UserDTO {
   - [x] void patch(String identifier)
   - [y] void delete identifier)
 
-- Pagination in the Future ?
+## Future Work
+
+- [Controller] all()/filter() -> needing pagination
+- [Controller] post()/patch() -> Data checks on form body
