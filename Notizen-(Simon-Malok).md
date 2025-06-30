@@ -86,6 +86,8 @@
 - [ ] Ungenutzte Klassen/Methoden löschen
 - [ ] Kontrolle, ob schichtprinzip durchgeführt
 - [ ] Fragen, ob daten von Frontend nach Backend direkt in model gemapped werden sollen (wegen DTO pattern, ansonsten DTOs nutzen)
+- [ ] Vor der Prüfung die Ports, die zum Debuggen offen sind in Docker (z.B. DB) auskommentieren.
+  - Weil Docker Internes Netzwerk & keine geöffneten Ports => Keine Security Tokens (bsp. API-Tokens) nötig
 
 
 ---
