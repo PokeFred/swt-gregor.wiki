@@ -146,3 +146,4 @@ Attributen und Methoden gemäß den UML-Konventionen.
     - Repository
     - Service
     - Controller
+- Bei POST und PATCH beim controller müsste man einen check machen, ob richtige Daten ankommen
