@@ -233,6 +233,8 @@ public class UserDTO {
   - [x] void create(args...)
   - [x] void update(args...)
   - [x] void delete(String identifier)
+  - add tennant
+  - remove tennant
 - CoursesService
   - [x] boolean exists(String identifier)
   - [x] List<CourseModel> all()
@@ -241,6 +243,8 @@ public class UserDTO {
   - [x] void create(args...)
   - [x] update(args...)
   - [x] void delete(String identifier)
+  - add participant
+  - remove participant
 - LocationService
   - [x] boolean exists(String identifier)
   - [x] List<LocationModel> all()
