@@ -250,3 +250,55 @@ public class UserDTO {
 - [Controller] all()/filter() -> needing pagination
 - [Controller] post()/patch() -> data checks on form body
 - [Controller] * -> roles to check authorization
+
+<br />
+
+UserService
+  - [x] boolean exists(String identifier)
+  - [x] boolean existsByEmail(String email)
+  - [x] List<UserModel> all()
+  - [x] List<UserModel> filter(args...)
+  - [x] Optional<UserModel> get(String identifier)
+  - [x] Optional<UserModel> getByEmail(String email)
+  - [x] Optional<UserModel> getBySession(SessionModel session)
+  - [x] void create(args...)
+  - [x] void update(args...)
+  - [x] void delete(String identifier)
+
+SessionService
+  - [x] boolean exists(String identifier)
+  - [x] List<SessionModel> all()
+  - [x] List<SessionModel> filter(args...)
+  - [x] Optional<SessionModel> get(String identifier)
+  - [x] Optional<SessionModel> getByUser(String user)
+  - [x] void create(args...)
+  - [x] void update(args...)
+  - [x] void delete(String user)
+  - [x] boolean isValid(SessionModel session)
+
+ApartmentService
+  - [x] boolean exists(String identifier)
+  - [x] List<ApartmentModel> all()
+  - [x] List<ApartmentModel> filter(args...)
+  - [x] Optional<ApartmentModel> get(String identifier)
+  - [x] void create(args...)
+  - [x] void update(args...)
+  - [x] void delete(String identifier)
+
+CoursesService
+  - [x] boolean exists(String identifier)
+  - [x] List<CourseModel> all()
+  - [x] List<CourseModel> filter(args...)
+  - [x] Optional<CourseModel> get(String identifier)
+  - [x] void create(args...)
+  - [x] update(args...)
+  - [x] void delete(String identifier)
+
+LocationService
+  - [x] boolean exists(String identifier)
+  - [x] List<LocationModel> all()
+  - [x] List<LocationModel> filter(args...)
+  - [x] Optional<LocationModel> get(String identifier)
+  - [x] void create(args...)
+  - [x] void update(args...)
+  - [x] void delete(String identifier)
