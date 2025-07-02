@@ -256,6 +256,6 @@ public class UserDTO {
 
 ## Future Work
 
-- [Controller] all()/filter() -> needing pagination
+- [Controller] all()/filter() -> needing pagination (& filter() not depends on all())
 - [Controller] post()/patch() -> data checks on form body
 - [Controller] * -> roles to check authorization
