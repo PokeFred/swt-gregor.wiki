@@ -254,6 +254,10 @@ public class UserDTO {
   - [x] void update(args...)
   - [x] void delete(String identifier)
 
+## Project Rules
+
+- Service methods (post()/patch()/delete()) working without checks on existance, the controller need to check it before
+
 ## Future Work
 
 - [Controller] all()/filter() -> needing pagination (& filter() not depends on all())
