@@ -253,7 +253,7 @@ public class UserDTO {
 
 <br />
 
-UserService
+- UserService
   - [x] boolean exists(String identifier)
   - [x] boolean existsByEmail(String email)
   - [x] List<UserModel> all()
@@ -264,8 +264,7 @@ UserService
   - [x] void create(args...)
   - [x] void update(args...)
   - [x] void delete(String identifier)
-
-SessionService
+- SessionService
   - [x] boolean exists(String identifier)
   - [x] List<SessionModel> all()
   - [x] List<SessionModel> filter(args...)
@@ -275,8 +274,7 @@ SessionService
   - [x] void update(args...)
   - [x] void delete(String user)
   - [x] boolean isValid(SessionModel session)
-
-ApartmentService
+- ApartmentService
   - [x] boolean exists(String identifier)
   - [x] List<ApartmentModel> all()
   - [x] List<ApartmentModel> filter(args...)
@@ -284,8 +282,7 @@ ApartmentService
   - [x] void create(args...)
   - [x] void update(args...)
   - [x] void delete(String identifier)
-
-CoursesService
+- CoursesService
   - [x] boolean exists(String identifier)
   - [x] List<CourseModel> all()
   - [x] List<CourseModel> filter(args...)
@@ -293,8 +290,7 @@ CoursesService
   - [x] void create(args...)
   - [x] update(args...)
   - [x] void delete(String identifier)
-
-LocationService
+- LocationService
   - [x] boolean exists(String identifier)
   - [x] List<LocationModel> all()
   - [x] List<LocationModel> filter(args...)
