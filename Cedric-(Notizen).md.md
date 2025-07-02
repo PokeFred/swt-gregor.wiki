@@ -204,55 +204,6 @@ public class UserDTO {
 
 ## ToDo
 
-- UserController
-  - [ ] List<UserDTO> all()
-  - [ ] List<UserDTO> filter()
-    - Filter Options ?
-  - [ ] UserDTO get(String identifier)
-  - [ ] void post()
-  - [ ] void patch(String identifier)
-  - [ ] void delete (String identifier)
-- SessionController
-  - [ ] List<SessionDTO> all()
-  - [ ] List<SessionDTO> filter()
-    - Filter Options ?
-  - [ ] SessionDTO get(String identifier)
-  - [ ] void post()
-  - [ ] void patch(String identifier)
-  - [ ] void delete (String identifier)
-- ApartmentController
-  - [x] List<ApartmentDTO> all()
-  - [ ] List<ApartmentDTO> filter()
-    - Filter Options ?
-  - [x] ApartmentDTO get(String identifier)
-  - [x] void post()
-  - [x] void patch(String identifier)
-  - [x] void delete (String identifier)
-- CoursesController
-  - [x] List<CourseDTO> all()
-  - [ ] List<CourseDTO> filter()
-    - Filter Options ?
-  - [x] CourseDTO get(String identifier)
-  - [x] void post()
-  - [x] void patch(String identifier)
-  - [x] void delete (String identifier)
-- LocationController (not created yet)
-  - [ ] List<LocationDTO> all()
-  - [ ] List<LocationDTO> filter()
-    - Filter Options ?
-  - [ ] LocationDTO get(String identifier)
-  - [ ] void post()
-  - [ ] void patch(String identifier)
-  - [ ] void delete (String identifier)
-
-## Future Work
-
-- [Controller] all()/filter() -> needing pagination
-- [Controller] post()/patch() -> data checks on form body
-- [Controller] * -> roles to check authorization
-
-<br />
-
 - UserService
   - [x] boolean exists(String identifier)
   - [x] boolean existsByEmail(String email)
@@ -298,3 +249,9 @@ public class UserDTO {
   - [x] void create(args...)
   - [x] void update(args...)
   - [x] void delete(String identifier)
+
+## Future Work
+
+- [Controller] all()/filter() -> needing pagination
+- [Controller] post()/patch() -> data checks on form body
+- [Controller] * -> roles to check authorization
