@@ -69,7 +69,7 @@
         - Beispiel: MqttService (Backend-External), Wrapped MqttAsyncClient, um einen konfigurierten Mqtt client bereitzustellen
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240205165856/proxypatternclassdiagram.webp)
     - [ ] State Pattern (Verhaltensmuster/Behavioral Pattern)
-        - hinschreiben wo es im code ist
+        - Beispiel: State klasse bei Course
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240212160624/ClassDiagramState.webp)
 
 - [ ] Entwurfsmuster im Klassendiagramm markiert
