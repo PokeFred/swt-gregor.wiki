@@ -64,13 +64,13 @@
 - [ ] Entwurfsmuster implementiert
     - [x] Factory-Method (Erzeugungssmuster/Creational Pattern)
         - Beispiel: get Methode in der Klasse UserService
-        - ![Pattern UML Example](bilder/Factory-Pattern.png)
+        - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240401155141/FactoryMethodDesignPattern.jpg)
     - [x] Proxy (Strukturmuster/Structural Pattern)
         - Beispiel: MqttService (Backend-External), Wrapped MqttAsyncClient, um einen konfigurierten Mqtt client bereitzustellen
-        - ![Pattern UML Example](bilder/Proxy-Pattern.png)
+        - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240205165856/proxypatternclassdiagram.webp)
     - [ ] State Pattern (Verhaltensmuster/Behavioral Pattern)
         - hinschreiben wo es im code ist
-        - ![Pattern UML Example](bilder/State-Pattern.png)
+        - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240212160624/ClassDiagramState.webp)
 
 - [ ] Entwurfsmuster im Klassendiagramm markiert
     - Farblich oder mit Notation
