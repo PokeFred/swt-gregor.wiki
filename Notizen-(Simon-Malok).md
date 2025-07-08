@@ -71,6 +71,7 @@
         - Beispiel: MqttService (Backend-External), Wrapped MqttAsyncClient, um einen konfigurierten Mqtt client bereitzustellen
         - https://www.geeksforgeeks.org/system-design/proxy-design-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240205165856/proxypatternclassdiagram.webp)
+        - Proxy leitet Befehle an das echte Objekt weiter
     - [x] State Pattern (Verhaltensmuster/Behavioral Pattern)
         - [ ] Nutzung der States auch im Frontend (handle methoden der einzelnen states sinnvoll genutzt)
         - Beispiel: CourseState Klasse. Benutzt im CourseModel
