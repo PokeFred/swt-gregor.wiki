@@ -64,6 +64,7 @@
 - [ ] Entwurfsmuster implementiert
     - [x] Factory-Method (Erzeugungssmuster/Creational Pattern)
         - Beispiel: create Methode in der Klasse UserService
+            - [ ] Muss noch ein Objekt davon returnen
         - https://www.geeksforgeeks.org/system-design/factory-method-for-designing-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240401155141/FactoryMethodDesignPattern.jpg)
     - [x] Proxy (Strukturmuster/Structural Pattern)
