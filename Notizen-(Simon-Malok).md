@@ -63,7 +63,7 @@
 ### Aufgabe 2: Integration von Entwurfsmustern in das OOD-Klassendiagramm
 - [ ] Entwurfsmuster implementiert
     - [x] Factory-Method (Erzeugungssmuster/Creational Pattern)
-        - Beispiel: get Methode in der Klasse UserService
+        - Beispiel: create Methode in der Klasse UserService
         - https://www.geeksforgeeks.org/system-design/factory-method-for-designing-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240401155141/FactoryMethodDesignPattern.jpg)
     - [x] Proxy (Strukturmuster/Structural Pattern)
