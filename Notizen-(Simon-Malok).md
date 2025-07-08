@@ -70,8 +70,9 @@
         - Beispiel: MqttService (Backend-External), Wrapped MqttAsyncClient, um einen konfigurierten Mqtt client bereitzustellen
         - https://www.geeksforgeeks.org/system-design/proxy-design-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240205165856/proxypatternclassdiagram.webp)
-    - [ ] State Pattern (Verhaltensmuster/Behavioral Pattern)
-        - hinschreiben wo es im code ist
+    - [x] State Pattern (Verhaltensmuster/Behavioral Pattern)
+        - [ ] Nutzung der States auch im Frontend (handle methoden der einzelnen states sinnvoll genutzt)
+        - Beispiel: CourseState Klasse. Benutzt im CourseModel
         - https://www.geeksforgeeks.org/system-design/state-design-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240212160624/ClassDiagramState.webp)
 
@@ -155,3 +156,4 @@ Attributen und Methoden gemäß den UML-Konventionen.
     - Service
     - Controller
 - Bei POST und PATCH beim controller müsste man einen check machen, ob richtige Daten ankommen
+- @CrossOrigin anstatt Cors
