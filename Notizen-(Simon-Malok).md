@@ -64,19 +64,24 @@
 - [ ] Entwurfsmuster implementiert
     - [x] Factory-Method (Erzeugungssmuster/Creational Pattern)
         - Beispiel: create Methode in der Klasse UserService
-            - [ ] Muss noch ein Objekt davon returnen
+            - [x] Muss noch ein Objekt davon returnen
+            - im uml müssen nur die services ausgeschrieben sein. modals sind egal 
         - https://www.geeksforgeeks.org/system-design/factory-method-for-designing-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240401155141/FactoryMethodDesignPattern.jpg)
+        - [x] Kontrolliert
+            - [ ] Abstrakte Factory und Abstrakte objekte 
     - [x] Proxy (Strukturmuster/Structural Pattern)
         - Beispiel: MqttService (Backend-External), Wrapped MqttAsyncClient, um einen konfigurierten Mqtt client bereitzustellen
         - https://www.geeksforgeeks.org/system-design/proxy-design-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240205165856/proxypatternclassdiagram.webp)
         - Proxy leitet Befehle an das echte Objekt weiter
+        - [x] Kontrolliert
     - [x] State Pattern (Verhaltensmuster/Behavioral Pattern)
         - [ ] Nutzung der States auch im Frontend (handle methoden der einzelnen states sinnvoll genutzt)
         - Beispiel: CourseState Klasse. Benutzt im CourseModel
         - https://www.geeksforgeeks.org/system-design/state-design-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240212160624/ClassDiagramState.webp)
+        - [x] Kontrolliert
 
 - [ ] Entwurfsmuster im Klassendiagramm markiert
     - Farblich oder mit Notation
@@ -97,6 +102,8 @@
 - [ ] Fragen, ob daten von Frontend nach Backend direkt in model gemapped werden sollen (wegen DTO pattern, ansonsten DTOs nutzen)
 - [ ] Vor der Prüfung die Ports, die zum Debuggen offen sind in Docker (z.B. DB) auskommentieren.
   - Weil Docker Internes Netzwerk & keine geöffneten Ports => Keine Security Tokens (bsp. API-Tokens) nötig
+- [ ] Readme im Github.
+- [ ] Backend anstatt Svelte Backend
 
 
 ---
