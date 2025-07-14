@@ -17,7 +17,7 @@
 
 ### Aufgabe 1: Verteilungsdiagramm
 - [x] Diagramm erstellen
-- [ ] Abgleich mit Projekt
+- [x] Abgleich mit Projekt
 
 ### Aufgabe 2: GitHub
 - [x] Repository erstellen
@@ -61,7 +61,7 @@
 
 
 ### Aufgabe 2: Integration von Entwurfsmustern in das OOD-Klassendiagramm
-- [ ] Entwurfsmuster implementiert
+- [x] Entwurfsmuster implementiert
     - [x] Factory-Method (Erzeugungssmuster/Creational Pattern)
         - Beispiel: create Methode in der Klasse UserService
             - [x] Muss noch ein Objekt davon returnen
@@ -69,7 +69,7 @@
         - https://www.geeksforgeeks.org/system-design/factory-method-for-designing-pattern/
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240401155141/FactoryMethodDesignPattern.jpg)
         - [x] Kontrolliert
-            - [ ] Abstrakte Factory und Abstrakte objekte 
+            - [x] Abstrakte Factory und Abstrakte objekte 
     - [x] Proxy (Strukturmuster/Structural Pattern)
         - Beispiel: MqttService (Backend-External), Wrapped MqttAsyncClient, um einen konfigurierten Mqtt client bereitzustellen
         - https://www.geeksforgeeks.org/system-design/proxy-design-pattern/
@@ -83,9 +83,9 @@
         - ![Pattern UML Example](https://media.geeksforgeeks.org/wp-content/uploads/20240212160624/ClassDiagramState.webp)
         - [x] Kontrolliert
 
-- [ ] Entwurfsmuster im Klassendiagramm markiert
+- [x] Entwurfsmuster im Klassendiagramm markiert
     - Farblich oder mit Notation
-- [ ] Begründung, warum man die Patterns nutzt
+- [x] Begründung, warum man die Patterns nutzt
 
 - Nur Patterns nutzen, die in der VL aufgelistet wurden
 
